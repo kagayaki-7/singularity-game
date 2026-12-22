@@ -8,4 +8,4 @@ The whole game is one file, `index.html`. It saves nothing about you: the only t
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The bundled three.js is also MIT (its notice is kept in index.html).
+MIT, see [LICENSE](LICENSE). The bundled three.js is also MIT (its notice is kept in index.html). The headline font is a subset of M PLUS Rounded 1c, under the SIL Open Font License 1.1, see [OFL.txt](OFL.txt).
